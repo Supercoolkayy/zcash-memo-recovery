@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "action": 0,
+      "after_zats": 31000496,
+      "before_zats": 31000496,
+      "compact_found": 32,
+      "issued": 128,
+      "late_position": 128,
+      "late_txid": "494d00bdf1c7535d34c8e883f8c2b8f7eb02e7aa4dd2ed2a748a6a5aba92b3c1",
+      "late_zats": 0,
+      "memo_bytes_matched": 512,
+      "memo_sha256": "9b60b42fe787154a8a3faa4cf999a37a3f230430a5248ca032b603b7df97c6e9",
+      "other_seed_receipts": 0,
+      "paid": 31,
+      "pool": "orchard",
+      "receipts_after_restore": 32,
+      "receipts_without_late_block": 31,
+      "requested": [
+        "494d00bdf1c7535d34c8e883f8c2b8f7eb02e7aa4dd2ed2a748a6a5aba92b3c1",
+        "592134683b9d58b26b2c36085aebef99d849681d4f25bcf1bd2cfd457549c733"
+      ],
+      "status": "PASS",
+      "unused": 96
+    },
+    {
+      "action": 0,
+      "after_zats": 31000496,
+      "before_zats": 31000496,
+      "compact_found": 32,
+      "issued": 128,
+      "late_position": 128,
+      "late_txid": "cf32bd887adf55d1c584763eec1d17c4b56ad8c48086cb32d4f1e9495a29ec79",
+      "late_zats": 0,
+      "memo_bytes_matched": 512,
+      "memo_sha256": "9b60b42fe787154a8a3faa4cf999a37a3f230430a5248ca032b603b7df97c6e9",
+      "other_seed_receipts": 0,
+      "paid": 31,
+      "pool": "ironwood",
+      "receipts_after_restore": 32,
+      "receipts_without_late_block": 31,
+      "requested": [
+        "98eefa72f253ff44bba4da39ebcdf87f0162ea4b03659935f25ccbc07027a856",
+        "cf32bd887adf55d1c584763eec1d17c4b56ad8c48086cb32d4f1e9495a29ec79"
+      ],
+      "status": "PASS",
+      "unused": 96
+    }
+  ],
+  "sdk_commit": "43fdac0a65a3fb913d5e66e3c54caea046b7824e"
+}

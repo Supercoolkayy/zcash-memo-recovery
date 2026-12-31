@@ -1,0 +1,151 @@
+{
+  "runs": [
+    {
+      "case": "exact",
+      "issued": 128,
+      "paid_indices_after_restore": 32,
+      "pool": "orchard",
+      "receipts": 32,
+      "status": "PASS",
+      "total_zats": 3200624,
+      "unused": 96
+    },
+    {
+      "case": "exact",
+      "issued": 128,
+      "paid_indices_after_restore": 32,
+      "pool": "ironwood",
+      "receipts": 32,
+      "status": "PASS",
+      "total_zats": 3200624,
+      "unused": 96
+    },
+    {
+      "case": "dense",
+      "issued": 32,
+      "paid_indices_after_restore": 32,
+      "pool": "orchard",
+      "receipts": 32,
+      "status": "PASS",
+      "total_zats": 3200528,
+      "unused": 0
+    },
+    {
+      "case": "dense",
+      "issued": 32,
+      "paid_indices_after_restore": 32,
+      "pool": "ironwood",
+      "receipts": 32,
+      "status": "PASS",
+      "total_zats": 3200528,
+      "unused": 0
+    },
+    {
+      "case": "last_only",
+      "issued": 128,
+      "paid_indices_after_restore": 1,
+      "pool": "orchard",
+      "receipts": 1,
+      "status": "PASS",
+      "total_zats": 100128,
+      "unused": 127
+    },
+    {
+      "case": "last_only",
+      "issued": 128,
+      "paid_indices_after_restore": 1,
+      "pool": "ironwood",
+      "receipts": 1,
+      "status": "PASS",
+      "total_zats": 100128,
+      "unused": 127
+    },
+    {
+      "case": "repeated",
+      "issued": 128,
+      "paid_indices_after_restore": 32,
+      "pool": "orchard",
+      "receipts": 34,
+      "status": "PASS",
+      "total_zats": 3400880,
+      "unused": 96
+    },
+    {
+      "case": "repeated",
+      "issued": 128,
+      "paid_indices_after_restore": 32,
+      "pool": "ironwood",
+      "receipts": 34,
+      "status": "PASS",
+      "total_zats": 3400880,
+      "unused": 96
+    },
+    {
+      "case": "long",
+      "issued": 1024,
+      "paid_indices_after_restore": 32,
+      "pool": "orchard",
+      "receipts": 32,
+      "status": "PASS",
+      "total_zats": 3201520,
+      "unused": 992
+    },
+    {
+      "case": "long",
+      "issued": 1024,
+      "paid_indices_after_restore": 32,
+      "pool": "ironwood",
+      "receipts": 32,
+      "status": "PASS",
+      "total_zats": 3201520,
+      "unused": 992
+    },
+    {
+      "case": "mined_batch",
+      "issued": 128,
+      "pool": "orchard",
+      "receipts": 32,
+      "status": "PASS",
+      "tip_height": 112,
+      "total_zats": 32000624,
+      "unused": 96
+    },
+    {
+      "case": "mined_batch",
+      "issued": 128,
+      "pool": "ironwood",
+      "receipts": 32,
+      "status": "PASS",
+      "tip_height": 112,
+      "total_zats": 32000624,
+      "unused": 96
+    },
+    {
+      "case": "mined_separate",
+      "heights": [
+        113,
+        115
+      ],
+      "issued": 128,
+      "late_payment": {
+        "action": 0,
+        "diversifier": "8017530fe13fcffc472d78",
+        "height": 115,
+        "index": 4607930864,
+        "memo_hex": "696e766974652d313238",
+        "pool": "ironwood",
+        "txid": "b44747fee7d08532a4b14fbb135ca416a17bf7006f2d5a0e503a1557229504db",
+        "version": 3,
+        "zats": 1000128
+      },
+      "pool": "ironwood",
+      "receipts": 32,
+      "status": "PASS",
+      "total_zats": 32000624,
+      "unused": 96,
+      "without_last_block": 31
+    }
+  ],
+  "sdk_commit": "43fdac0a65a3fb913d5e66e3c54caea046b7824e",
+  "status": "PASS"
+}
