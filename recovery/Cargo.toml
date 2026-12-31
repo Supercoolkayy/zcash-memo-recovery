@@ -1,0 +1,34 @@
+[package]
+name = "zignal-receipt-restore"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+publish = false
+
+[dependencies]
+zcash_client_sqlite = { path = "../source/zcash_client_sqlite", features = ["orchard", "test-dependencies", "transparent-inputs"] }
+zcash_client_backend = { path = "../source/zcash_client_backend", features = ["orchard", "test-dependencies", "transparent-inputs"] }
+zcash_protocol = { path = "../source/components/zcash_protocol", features = ["local-consensus"] }
+zcash_keys = { path = "../source/zcash_keys", features = ["orchard", "sapling", "transparent-inputs"] }
+zcash_primitives = { path = "../source/zcash_primitives", default-features = false }
+orchard = { version = "=0.17.0", default-features = false }
+rand = "0.10"
+rand_chacha = "0.10"
+rusqlite = { version = "=0.42.0", features = ["bundled"] }
+secrecy = "0.8"
+serde_json = "1"
+zip32 = { version = "0.3", default-features = false }
+hex = "0.4"
+prost = "0.14"
+
+[profile.dev]
+debug = 0
+
+[profile.dev.package."pasta_curves"]
+opt-level = 3
+[profile.dev.package."halo2_poseidon"]
+opt-level = 2
+[profile.dev.package."orchard"]
+opt-level = 2
+[profile.dev.package."sinsemilla"]
+opt-level = 2
