@@ -1,0 +1,15 @@
+/source/
+/recovery/target/
+/rerun/
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+/local-temporal-*/
+/new-orchard/
+/new-ironwood/
+/new-run/
+/regtest/.local/
+*.db
+*.db-*
+*.log
